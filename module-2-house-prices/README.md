@@ -22,7 +22,7 @@ import joblib
 import requests
 from io import BytesIO
 
-BASE_URL = "https://raw.githubusercontent.com/<username>/ml-course-sirotkin/main/module-2-house-prices"
+BASE_URL = "https://raw.githubusercontent.com/hulinado949-lab/ml-course-sirotkin/main/module-2-house-prices"
 model = joblib.load(BytesIO(requests.get(f"{BASE_URL}/models/best_model.pkl").content))
 scaler = joblib.load(BytesIO(requests.get(f"{BASE_URL}/models/scaler.pkl").content))
 ```
