@@ -5,7 +5,7 @@
     "r2_log": 0.7387431390895545,
     "rmse_real": 38055.344723466595,
     "mae_real": 30765.044172881975,
-    "train_time_sec": 0.04496192932128906
+    "train_time_sec": 0.04056859016418457
   },
   "ridge": {
     "rmse_log": 0.13489182660729843,
@@ -13,7 +13,7 @@
     "r2_log": 0.8920618806882238,
     "rmse_real": 23289.217214488774,
     "mae_real": 16667.603620358237,
-    "train_time_sec": 3.976004123687744,
+    "train_time_sec": 3.5258381366729736,
     "alpha": 200.0
   },
   "lasso": {
@@ -22,7 +22,7 @@
     "r2_log": 0.9093435899575417,
     "rmse_real": 20016.96273844982,
     "mae_real": 14245.619450018803,
-    "train_time_sec": 0.30684852600097656,
+    "train_time_sec": 0.2937145233154297,
     "alpha": 0.003,
     "n_features_selected": 99,
     "n_features_dropped": 128
@@ -33,7 +33,7 @@
     "r2_log": 0.9086250834656725,
     "rmse_real": 19972.78355608326,
     "mae_real": 14271.19723393816,
-    "train_time_sec": 0.44878649711608887
+    "train_time_sec": 0.39943671226501465
   },
   "xgboost_bonus": {
     "rmse_log": 0.1271747754752746,
@@ -41,7 +41,7 @@
     "r2_log": 0.9040587141779269,
     "rmse_real": 21252.743452779723,
     "mae_real": 14856.948884310781,
-    "train_time_sec": 0.6571192741394043
+    "train_time_sec": 0.4021298885345459
   },
   "best_linear_model": "Lasso",
   "best_overall_model": "Lasso"
