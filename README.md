@@ -17,6 +17,6 @@
 
 | Модуль | Датасет | Лучшая модель | Основная метрика | Дата сдачи |
 |---|---|---|---|---|
-| 1 | Titanic | Logistic Regression | ROC-AUC = 0.8489 | 2026-12-03 |
-| 2 | House Prices | Lasso (`alpha=0.003`) | R² = 0.9093 (RMSE log = 0.1236) | 2026-12-03 |
-| 3 | Telco Customer Churn | LightGBM (Optuna) | ROC-AUC = 0.8472 | 2026-12-03 |
+| 1 | Titanic | Logistic Regression | ROC-AUC = 0.8489 | 15-12-2026 |
+| 2 | House Prices | Lasso (`alpha=0.003`) | R² = 0.9093 (RMSE log = 0.1236) | 15-12-2026 |
+| 3 | Telco Customer Churn | LightGBM (Optuna) | ROC-AUC = 0.8472 | 15-12-2026 |
